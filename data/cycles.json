@@ -1132,8 +1132,8 @@
     "started_at": "2026-12-01T20:24:22.637518+00:00",
     "peaked_at": "2026-12-01T20:24:22.637518+00:00",
     "ended_at": "2026-12-04T23:24:22.637518+00:00",
-    "archived_at": "2026-12-05T02:24:22.637518+00:00",
-    "article_count": 5189,
+    "archived_at": "2026-12-05T11:49:47.937976+00:00",
+    "article_count": 5254,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
     "verdict": "S2 likely",
@@ -2066,9 +2066,10 @@
       }
     ],
     "max_stickiness": 100,
-    "duplicate_count": 3,
+    "duplicate_count": 4,
     "duplicate_cycle_ids": [
       "493c2482fc176d3bea",
+      "73d50d54f36fc30c44",
       "e728670dfd096d5f30",
       "f5c8d7c8359536552a"
     ],
@@ -2109,7 +2110,7 @@
     "started_at": "2026-11-30T21:30:56.226602+00:00",
     "peaked_at": "2026-11-30T21:30:56.226602+00:00",
     "ended_at": "2026-12-03T18:30:56.226602+00:00",
-    "archived_at": "2026-12-04T19:41:36.531656+00:00",
+    "archived_at": "2026-12-05T11:49:47.937976+00:00",
     "article_count": 14,
     "phase": "Residual dust tail",
     "lifecycle_phase": "Residual dust tail",
@@ -2552,10 +2553,11 @@
     ],
     "sticky_stories": [],
     "max_stickiness": 0,
-    "duplicate_count": 2,
+    "duplicate_count": 3,
     "duplicate_cycle_ids": [
       "5cd9997ace6714b605",
-      "aea4fa5d3822b9c742"
+      "aea4fa5d3822b9c742",
+      "e790942f2a1d96a282"
     ],
     "dedupe_reason": "same semantic label and nearby peak; retained strongest representative"
   },
