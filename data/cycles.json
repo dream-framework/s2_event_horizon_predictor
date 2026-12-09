@@ -34,8 +34,8 @@
     "started_at": "2026-12-07T20:16:11.437434+00:00",
     "peaked_at": "2026-12-07T20:16:11.437434+00:00",
     "ended_at": "2026-12-08T11:16:11.437434+00:00",
-    "archived_at": "2026-12-08T14:16:11.437434+00:00",
-    "article_count": 5804,
+    "archived_at": "2026-12-09T00:42:59.200783+00:00",
+    "article_count": 5883,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
     "verdict": "tied / mixed",
@@ -628,7 +628,12 @@
       }
     ],
     "max_stickiness": 48,
-    "duplicate_count": 1
+    "duplicate_count": 2,
+    "duplicate_cycle_ids": [
+      "42edbd91453d1f89a9",
+      "935ee5bbf3fbca6b5b"
+    ],
+    "dedupe_reason": "same semantic label and nearby peak; retained strongest representative"
   },
   {
     "cycle_id": "9b797382888a34a5be",
@@ -425607,8 +425612,8 @@
     "started_at": "2026-12-02T14:18:02.045467+00:00",
     "peaked_at": "2026-12-02T14:18:02.045467+00:00",
     "ended_at": "2026-12-05T23:18:02.045467+00:00",
-    "archived_at": "2026-12-08T14:16:11.437434+00:00",
-    "article_count": 14,
+    "archived_at": "2026-12-09T00:42:59.200783+00:00",
+    "article_count": 16,
     "phase": "Residual dust tail",
     "lifecycle_phase": "Residual dust tail",
     "verdict": "S2 weak",
@@ -426116,10 +426121,31 @@
         "source_tier_count": 0
       }
     ],
-    "sticky_stories": [],
-    "max_stickiness": 0,
-    "duplicate_count": 5,
+    "sticky_stories": [
+      {
+        "id": "2be4e96cd35dc39f2b",
+        "title": "Watch: Get the skinny on GLP-1 safety - Association of Health Care Journalists",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWpBdzl1WEF4YlpTcE50QTNaZlpMU2FFclQyOVhOWEpCMlVQMVpjR1Zra1BLOTdRZ0p2OWdBQWdKZGFUNFNsQ3E2QUdHQTl0Q29LMVJTSndZX3hTaE1TYWV5MV90R1FkRzZhTHBsWlBWeXhOeG9ZYi1uenhsR3dJMnBtekc4UQ?oc=5",
+        "source": "Google News Public Health",
+        "published_at": "2026-12-08T22:12:01+00:00",
+        "stickiness_score": 52,
+        "residual_contribution": 0.153346,
+        "expected_s2": 0.274473,
+        "observed_corrected": 0.427819,
+        "age_after_peak_hours": 150.484,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor",
+        "horizon_score": 33,
+        "horizon_phase": "local anomaly",
+        "horizon_index": 0.501861,
+        "deviation_ratio": 1.558692,
+        "cross_scale_coherence": 0.321976
+      }
+    ],
+    "max_stickiness": 52,
+    "duplicate_count": 6,
     "duplicate_cycle_ids": [
+      "2c7e5458fc72d6a1dc",
       "2e0aa674faa9dbc0c3",
       "9f614a018192a01432",
       "b7eff19bf4218ac6c6",
