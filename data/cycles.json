@@ -34,7 +34,7 @@
     "started_at": "2026-12-07T21:42:11.150577+00:00",
     "peaked_at": "2026-12-07T21:42:11.150577+00:00",
     "ended_at": "2026-12-09T09:42:11.150577+00:00",
-    "archived_at": "2026-12-10T19:35:09.722983+00:00",
+    "archived_at": "2026-12-11T10:10:15.183996+00:00",
     "article_count": 6354,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
@@ -747,9 +747,10 @@
       }
     ],
     "max_stickiness": 100,
-    "duplicate_count": 5,
+    "duplicate_count": 6,
     "duplicate_cycle_ids": [
       "42edbd91453d1f89a9",
+      "4c55f5e5118ed3185b",
       "935ee5bbf3fbca6b5b",
       "93df652d8bdb485a80",
       "b862bb6c6cabd11b46",
@@ -792,8 +793,8 @@
     "started_at": "2026-12-07T13:35:09.722983+00:00",
     "peaked_at": "2026-12-07T13:35:09.722983+00:00",
     "ended_at": "2026-12-10T16:35:09.722983+00:00",
-    "archived_at": "2026-12-10T19:35:09.722983+00:00",
-    "article_count": 11,
+    "archived_at": "2026-12-11T10:10:15.183996+00:00",
+    "article_count": 12,
     "phase": "Cooling",
     "lifecycle_phase": "Cooling",
     "verdict": "tied / mixed",
@@ -1308,7 +1309,12 @@
       }
     ],
     "max_stickiness": 68,
-    "duplicate_count": 1
+    "duplicate_count": 2,
+    "duplicate_cycle_ids": [
+      "924d2ebf19f7a712c4",
+      "cafbbc83f38ba5b98d"
+    ],
+    "dedupe_reason": "same semantic label and nearby peak; retained strongest representative"
   },
   {
     "cycle_id": "9b797382888a34a5be",
