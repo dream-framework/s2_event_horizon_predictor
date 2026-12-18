@@ -34,8 +34,8 @@
     "started_at": "2026-12-16T18:54:44.643011+00:00",
     "peaked_at": "2026-12-16T18:54:44.643011+00:00",
     "ended_at": "2026-12-17T09:54:44.643011+00:00",
-    "archived_at": "2026-12-17T22:46:25.899702+00:00",
-    "article_count": 5533,
+    "archived_at": "2026-12-18T02:15:04.845841+00:00",
+    "article_count": 5631,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
     "verdict": "tied / mixed",
@@ -628,8 +628,9 @@
       }
     ],
     "max_stickiness": 57,
-    "duplicate_count": 3,
+    "duplicate_count": 4,
     "duplicate_cycle_ids": [
+      "66e555628697763811",
       "9147f8c90de028fe72",
       "9382dc3206891e1f1c",
       "edccfd4a5e8cd00356"
