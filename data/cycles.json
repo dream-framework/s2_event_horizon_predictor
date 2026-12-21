@@ -34,8 +34,8 @@
     "started_at": "2026-12-17T20:00:30.344412+00:00",
     "peaked_at": "2026-12-17T20:00:30.344412+00:00",
     "ended_at": "2026-12-20T05:00:30.344412+00:00",
-    "archived_at": "2026-12-20T22:26:24.462947+00:00",
-    "article_count": 6648,
+    "archived_at": "2026-12-21T01:59:59.508514+00:00",
+    "article_count": 6706,
     "phase": "Cooling",
     "lifecycle_phase": "Cooling",
     "verdict": "S2 likely",
@@ -866,12 +866,13 @@
       }
     ],
     "max_stickiness": 51,
-    "duplicate_count": 7,
+    "duplicate_count": 8,
     "duplicate_cycle_ids": [
       "0aebd244f6de5ce4ea",
       "161e60d79963715142",
       "37e3b4a3ecd95a8379",
       "5d704ee59ef1221012",
+      "6252544944b02c22c7",
       "873d1629be133696fc",
       "bc1bd46c457746bd4d",
       "cd082112f5ddb8d238"
@@ -913,7 +914,7 @@
     "started_at": "2026-12-17T07:43:40.103851+00:00",
     "peaked_at": "2026-12-17T07:43:40.103851+00:00",
     "ended_at": "2026-12-18T16:43:40.103851+00:00",
-    "archived_at": "2026-12-20T19:16:56.566037+00:00",
+    "archived_at": "2026-12-21T01:59:59.508514+00:00",
     "article_count": 14,
     "phase": "Residual dust tail",
     "lifecycle_phase": "Residual dust tail",
@@ -1210,7 +1211,7 @@
       }
     ],
     "max_stickiness": 54,
-    "duplicate_count": 9,
+    "duplicate_count": 10,
     "duplicate_cycle_ids": [
       "022f653022e8e57013",
       "0553d8989eca2b7070",
