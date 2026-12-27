@@ -34,7 +34,7 @@
     "started_at": "2026-12-22T18:54:47.430634+00:00",
     "peaked_at": "2026-12-22T18:54:47.430634+00:00",
     "ended_at": "2026-12-23T18:54:47.430634+00:00",
-    "archived_at": "2026-12-27T00:39:48.108279+00:00",
+    "archived_at": "2026-12-27T07:06:59.199127+00:00",
     "article_count": 7607,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
@@ -679,11 +679,12 @@
       }
     ],
     "max_stickiness": 43,
-    "duplicate_count": 10,
+    "duplicate_count": 11,
     "duplicate_cycle_ids": [
       "0d44d1894d872644ad",
       "305ce4957a037758c3",
       "6fdad394d9d0bba34e",
+      "a94f464c58eefd471e",
       "daa8858206359d72c7",
       "f1ba821c4043fed4ed"
     ],
@@ -1214,7 +1215,7 @@
     "started_at": "2026-12-21T03:49:27.658228+00:00",
     "peaked_at": "2026-12-21T03:49:27.658228+00:00",
     "ended_at": "2026-12-26T06:49:27.658228+00:00",
-    "archived_at": "2026-12-27T00:39:48.108279+00:00",
+    "archived_at": "2026-12-27T07:06:59.199127+00:00",
     "article_count": 10,
     "phase": "Residual dust tail",
     "lifecycle_phase": "Residual dust tail",
@@ -1963,7 +1964,7 @@
     ],
     "sticky_stories": [],
     "max_stickiness": 0,
-    "duplicate_count": 4,
+    "duplicate_count": 5,
     "duplicate_cycle_ids": [
       "48eb8601a639fcc9d5",
       "7d2f0bcaa0a8149972",
