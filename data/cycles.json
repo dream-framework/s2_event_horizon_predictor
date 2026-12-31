@@ -34,7 +34,7 @@
     "started_at": "2026-12-29T19:27:09.575695+00:00",
     "peaked_at": "2026-12-29T19:27:09.575695+00:00",
     "ended_at": "2026-12-30T16:27:09.575695+00:00",
-    "archived_at": "2026-12-31T07:55:09.510276+00:00",
+    "archived_at": "2026-12-31T16:20:39.514797+00:00",
     "article_count": 6433,
     "phase": "Active plateau",
     "lifecycle_phase": "Active plateau",
@@ -662,8 +662,9 @@
       }
     ],
     "max_stickiness": 72,
-    "duplicate_count": 2,
+    "duplicate_count": 3,
     "duplicate_cycle_ids": [
+      "3f25cc68740e7ddaed",
       "7bfbdc850ccfe46a3f",
       "a71082002ab5c5c481"
     ],
@@ -704,7 +705,7 @@
     "started_at": "2026-12-24T16:00:14.516273+00:00",
     "peaked_at": "2026-12-24T16:00:14.516273+00:00",
     "ended_at": "2026-12-30T22:00:14.516273+00:00",
-    "archived_at": "2026-12-31T07:55:09.510276+00:00",
+    "archived_at": "2026-12-31T16:20:39.514797+00:00",
     "article_count": 14,
     "phase": "Residual dust tail",
     "lifecycle_phase": "Residual dust tail",
@@ -1604,14 +1605,35 @@
         "source_tier_count": 0
       }
     ],
-    "sticky_stories": [],
-    "max_stickiness": 0,
-    "duplicate_count": 5,
+    "sticky_stories": [
+      {
+        "id": "f4bec7b308a67a17b9",
+        "title": "Black Box: The Chatbots | Life Raft | Episode 4 - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2NlUFdSc01LbWpUSkh0bzRKYjdRX1lyVllyZTFOa3FtclRwU0NPTENvNE5EZnBjZ015TElIamtZa0NCdk5xN0VRS3RhbVBxTHViaGJJSVhfQVZNTmhHYU1CNUtoTVZ2Ry1ybWhhM3B1eHBHcmxyR0ljVGFvV216LS1MdVY4bG1pWEpvcUxXQjVST3ZDbk1xR3IyYTlXSEl6?oc=5",
+        "source": "Google News AI",
+        "published_at": "2026-12-31T14:00:00+00:00",
+        "stickiness_score": 31,
+        "residual_contribution": 0.057812,
+        "expected_s2": 0.262696,
+        "observed_corrected": 0.320508,
+        "age_after_peak_hours": 165.656,
+        "post_lambda_q": true,
+        "role": "post-lambda_q survivor",
+        "horizon_score": 37,
+        "horizon_phase": "local anomaly",
+        "horizon_index": 0.411499,
+        "deviation_ratio": 1.220072,
+        "cross_scale_coherence": 0.337274
+      }
+    ],
+    "max_stickiness": 31,
+    "duplicate_count": 6,
     "duplicate_cycle_ids": [
       "066b6db41a94d8a4c0",
       "10c43e58b3600ef171",
       "442ea47d0ffc47712f",
-      "6d3e225063ca292f2e"
+      "6d3e225063ca292f2e",
+      "bab99d2ec1715cb9d9"
     ],
     "dedupe_reason": "same semantic label and nearby peak; retained strongest representative"
   },
